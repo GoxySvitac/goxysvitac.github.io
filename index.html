@@ -1,12 +1,79 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Home</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adsterra Integration Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Container to center the banner ad */
+        .ad-banner-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 20px 0;
+            min-height: 90px;
+            /* Prevents layout shift while ad loads */
+        }
+    </style>
 </head>
 
 <body>
-    <script data-cfasync="false" src="https://bauval.org/14/4b20508b319fa22d248f4d6401e8327a"></script>        
+
+    <header>
+        <h1>My Website</h1>
+    </header>
+
+    <div class="container">
+        <h2>Welcome to the Content</h2>
+        <p>Here is some sample text. Below this paragraph is where a standard Adsterra display banner is placed.</p>
+
+        <!-- ========================================== -->
+        <!-- 1. ADSTERRA BANNER AD PLACEMENT            -->
+        <!-- ========================================== -->
+        <div class="ad-banner-container">
+
+            <script data-cfasync="false" src="https://bauval.org/14/4b20508b319fa22d248f4d6401e8327a"></script>
+
+            <!-- Visual Placeholder for testing layout -->
+            <div
+                style="width: 728px; height: 90px; border: 2px dashed #ccc; display: flex; align-items: center; justify-content: center; color: #888;">
+                Adsterra 728x90 Banner Placeholder
+            </div>
+
+        </div>
+        <!-- ========================================== -->
+
+        <p>More article content continues here. Notice how the Social Bar will appear floating in the corner of your
+            screen once the active script is added.</p>
+    </div>
+
+
+    
+<script data-cfasync="false" src="https://bauval.org/14/4b20508b319fa22d248f4d6401e8327a"></script>
 </body>
 
 </html>
