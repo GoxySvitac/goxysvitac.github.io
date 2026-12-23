@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "haxe",
+			"args": "active configuration",
+			"group": "build",
+			"label": "haxe: active configuration"
+		},
+		{
+			"label": "Send",
+			"type": "shell",
+			"command": "./send.sh",
+			"group": "build"
+		},
+		{
+			"label": "Squash",
+			"type": "shell",
+			"command": "./squash.sh",
+			"group": "build"
+		}
+	]
+}
