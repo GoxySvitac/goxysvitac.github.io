@@ -1,18 +1,52 @@
-body,
-html {
+html,
+body {
     margin: 0;
-    background: #000;
     width: 100%;
     height: 100%;
+    background: #080b16;
 }
 
 body {
     display: flex;
     justify-content: center;
     align-items: center;
+    overflow: hidden;
+
+    /* Dark blue atmospheric background */
+    background:
+        radial-gradient(ellipse at center,
+            #182344 0%,
+            #0b1020 60%,
+            #05070d 100%);
 }
 
+/* CRT scanlines + vignette */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+
+    background:
+        repeating-linear-gradient(to bottom,
+            transparent 0px,
+            rgba(32, 64, 127, 0.16) 2px,
+            transparent 4px,
+            transparent 8px),
+        radial-gradient(ellipse at center,
+            transparent 55%,
+            rgba(0, 0, 0, 0.45) 100%);
+}
+
+/* Game canvas */
 canvas {
     image-rendering: pixelated;
     touch-action: none;
+
+    /* Blue / purple CRT glow */
+    box-shadow:
+        0 0 12px rgba(80, 140, 255, 0.40),
+        0 0 35px rgba(80, 100, 255, 0.25),
+        0 0 80px rgba(150, 50, 255, 0.15);
 }
